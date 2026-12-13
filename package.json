@@ -62,7 +62,7 @@
     "maplibre-gl": "6.22.0",
     "prettier": "3.10.2",
     "semantic-release": "26.0.2",
-    "solid-js": "1.9.20",
+    "solid-js": "1.9.21",
     "tsdown": "^0.23.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0",
