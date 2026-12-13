@@ -44,30 +44,30 @@
     "solid-js": "*"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@semantic-release/changelog": "7.0.0",
     "@semantic-release/git": "11.0.1",
     "@solidjs/testing-library": "0.8.10",
     "@testing-library/jest-dom": "8.0.0",
     "@types/geojson": "^7946.0.16",
-    "@vitest/coverage-v8": "5.1.1",
-    "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-solid": "0.20.1",
     "husky": "9.1.7",
-    "jsdom": "31.0.1",
+    "jsdom": "31.2.0",
     "jsdom-worker": "0.3.0",
     "maplibre-gl": "6.19.0",
-    "prettier": "3.10.1",
-    "semantic-release": "26.0.1",
+    "prettier": "3.10.2",
+    "semantic-release": "26.0.2",
     "solid-js": "1.9.20",
     "tsdown": "^0.23.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.73.0",
+    "typescript-eslint": "8.75.0",
     "unplugin-solid": "2.0.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.29.0"
 }
